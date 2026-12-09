@@ -377,52 +377,6 @@
   color: var(--accent-primary);
 }
 
-/* Standing transparency notice. It is the one place that states outright that
-   the imagery is synthetic and the content invented, so it is set at reading
-   size on the secondary ink — not shrunk into the fine print it is disclosing. */
-.footer-notice {
-  margin-top: 2rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--border-light);
-  color: var(--text-secondary);
-  font-size: 0.9rem;
-  line-height: 1.7;
-  display: grid;
-  gap: 0.85rem;
-}
-
-.footer-notice strong {
-  color: var(--text-primary);
-}
-
-.footer-notice a {
-  color: var(--accent-primary);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-/* Dimmed with the muted token rather than opacity, which would have knocked
-   the composited contrast back below the threshold the token guarantees. */
-.footer-notice .footer-credit {
-  margin-top: 0.4rem;
-  color: var(--text-muted);
-}
-
-/* Above the footer's single-column breakpoint there is room to set the two
-   paragraphs side by side, so the notice uses the whole footer width instead of
-   running down a single column pinned to the left edge. The credit line spans
-   underneath. */
-@media (min-width: 869px) {
-  .footer-notice {
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem 3.5rem;
-  }
-
-  .footer-notice .footer-credit {
-    grid-column: 1 / -1;
-  }
-}
-
 /* Responsive Layout Media Queries */
 
 /* The logo, the switch and eight links need around 950px before the row starts
@@ -504,12 +458,6 @@
     text-align: center;
   }
 
-  /* Centres the one-line credit. The two disclosure paragraphs above it are
-     five or six lines each on a phone and are justified instead, with the rest
-     of the running prose, in base.css. */
-  .footer-notice {
-    text-align: center;
-  }
 }
 
 /* On the narrowest phones the wordmark, the switch and the burger stop fitting

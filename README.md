@@ -44,7 +44,7 @@ every line by hand or that the fictional business content is ready for real-worl
 - **Three supporting documents** — privacy policy, disclaimer and a custom 404,
   sharing the same header and footer
 - **Legal scaffolding** — a GDPR-shaped privacy policy and a disclaimer covering
-  AI-generated imagery, fictional testimonials and health claims, both linked from
+  AI-assisted imagery, fictional testimonials and health claims, both linked from
   the footer of every page, with the parts you must fill in marked inline
 - **BMI and calorie calculator** — height, weight and activity level in, result out,
   without leaving the page
@@ -204,3 +204,9 @@ not redistribute or sell it as a template, theme or starter kit, modified or not
 Full terms in [LICENSE](LICENSE).
 
 Different terms, or a custom build? **contatti.codedge@gmail.com**
+
+## AI transparency review — 9 December 2026
+
+The original generated images were committed on 31 July 2026; the 2 August additions are responsive resizing derivatives. They predate the Article 50 content threshold, so this version does not add retrospective per-image labels. The demo is identified as fictional in its opening text, and the footer links to the existing disclaimer for imagery, testimonials and results. Long duplicate footer warnings were removed.
+
+Review new generated images separately before publishing: a legal-page link alone does not replace clear first-exposure disclosure where Article 50 requires it. Configure the real publisher and actual visitor-data processing before a client launch. [European Commission FAQ](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act).

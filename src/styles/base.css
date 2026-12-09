@@ -194,9 +194,6 @@ ul, ol {
   .program-body p,
   .quote-text,
   .accordion-body p,
-  /* Not the credit line under them: it is one line, and it centres with the
-     rest of the footer. */
-  .footer-notice p:not(.footer-credit),
   .legal-notice p,
   .legal-prose p,
   .legal-prose li {
