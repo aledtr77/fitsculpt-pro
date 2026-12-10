@@ -177,8 +177,9 @@ scaffolding, not as finished documents. Every spot needing your details is marke
 `[LIKE THIS]` and rendered as a highlighted chip so it is impossible to miss on the
 page. Replace them all, adapt the text to the services you actually run, and have a
 professional review it. A policy published with the placeholders still in it is worse
-than none. The demo-content notice in the footer applies as written for as long as the
-AI imagery is still there — delete it once you have swapped in real photographs.
+than none. The footer's Disclaimer link opens the central notice about the supplied
+images, fictional names and sample results. Review that notice when replacing the demo
+material so it accurately describes the content you publish.
 
 **Point the origins at your domain.** `og:url`, `og:image` and `rel="canonical"` on
 every page, the `@id`/`url` fields in the JSON-LD block in `index.html`, and both
